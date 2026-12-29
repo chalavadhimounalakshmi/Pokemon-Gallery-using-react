@@ -1,0 +1,53 @@
+
+.axios-page {
+    min-height: 100vh;
+    padding: 40px 30px;
+    background-color: #f5f3ff;
+    font-family: Arial, sans-serif;
+}
+
+.axios-heading {
+    text-align: center;
+    color: #5b21b6;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.axios-subheading {
+    text-align: center;
+    color: #777;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.axios-product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+/* Responsive design */
+
+@media (max-width: 1000px) {
+    .axios-product-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 750px) {
+    .axios-product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .axios-product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .axios-page {
+        padding: 25px 15px;
+    }
+}
